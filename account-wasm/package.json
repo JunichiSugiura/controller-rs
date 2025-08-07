@@ -27,6 +27,11 @@
       "import": "./pkg-controller/account_wasm.js",
       "require": "./pkg-controller/account_wasm.js"
     },
+    "./wasm": {
+      "types": "./pkg-controller/account_wasm_bg.d.ts",
+      "import": "./pkg-controller/account_wasm.wasm",
+      "require": "./pkg-controller/account_wasm.wasm"
+    },
     "./controller": {
       "types": "./pkg-controller/account_wasm.d.ts",
       "import": "./pkg-controller/account_wasm.js",
